@@ -2,6 +2,17 @@
 
 I build the tools I need, and reshape good references to fit my own standards rather than using them as-is. Lately I've been digging into systems, embedded, and motion capture.
 
+### 📊 Stats
+
+<p>
+  <img width="47.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OneVth&theme=nightowl" alt="OneVth's GitHub stats" />
+  <img width="47.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OneVth&theme=nightowl" alt="Top languages" />
+</p>
+
+<p>
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OneVth&theme=nightowl" alt="Profile summary" />
+</p>
+
 ## 🌱 Open-source contributions
 
 **ComfyUI Documentation** ([Comfy-Org/docs](https://github.com/Comfy-Org/docs)) — Added Korean (ko) localization as the 4th official language (1,100+ pages), now live at [docs.comfy.org/ko](https://docs.comfy.org/ko).
