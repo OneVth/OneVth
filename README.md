@@ -13,7 +13,7 @@
 ---
 ## 👨‍💻 About Me
 
-I build the tools I need, and reshape good references to fit my own standards rather than using them as-is. Lately I've been digging into systems, embedded, and motion capture.
+I build the tools I need, and reshape good references to fit my own standards rather than using them as-is. Lately I've been building generative-AI tooling (ComfyUI pipelines, MCP servers) and contributing to open source.
 
 ## 📊 Stats
 
@@ -30,8 +30,14 @@ I build the tools I need, and reshape good references to fit my own standards ra
 
 **ComfyUI Documentation** ([Comfy-Org/docs](https://github.com/Comfy-Org/docs)) — Added Korean (ko) localization as the 4th official language (1,100+ pages), now live at [docs.comfy.org/ko](https://docs.comfy.org/ko).
 
-- [#1109](https://github.com/Comfy-Org/docs/pull/1109) — Built an automated workflow to bootstrap the ko locale (~1,100 pages) and cleaned up MDX/build errors before submission. 
+- [#1109](https://github.com/Comfy-Org/docs/pull/1109) — Built an automated workflow to bootstrap the ko locale (~1,100 pages) and cleaned up MDX/build errors before submission.
 - [#1124](https://github.com/Comfy-Org/docs/issues/1124) → [#1126](https://github.com/Comfy-Org/docs/pull/1126) — Raised the lack of consistent term mapping in the pipeline, which led the maintainer to implement a glossary system.
+
+**RustDesk** ([rustdesk/doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com)) — Added the Korean (ko) translation and fixed a stale cross-locale anchor ([#620](https://github.com/rustdesk/doc.rustdesk.com/pull/620), [#621](https://github.com/rustdesk/doc.rustdesk.com/pull/621)).
+
+**SearXNG** ([searxng/searxng](https://github.com/searxng/searxng)) — Refactored engine date parsing to use `datetime.fromisoformat` over manual `strptime` ([#6394](https://github.com/searxng/searxng/pull/6394)).
+
+**Flexcyon** ([flexcyon/docs-en](https://github.com/flexcyon/docs-en)) — Added the Korean (ko) translation and repaired broken internal links across the en/zh docs ([#6](https://github.com/flexcyon/docs-en/pull/6), [#12](https://github.com/flexcyon/docs-en/pull/12)).
 
 ## 🛠️ Skills
 
